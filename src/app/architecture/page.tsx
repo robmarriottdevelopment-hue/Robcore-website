@@ -140,9 +140,12 @@ export default function ArchitecturePage() {
                             </p>
                         </div>
                         <div className="flex justify-center md:justify-end">
-                            <button className="h-48 w-48 rounded-full border border-accent-primary/20 flex items-center justify-center group hover:bg-accent-primary transition-all duration-500">
+                            <a
+                                href="mailto:rob.marriott.development@googlemail.com"
+                                className="h-48 w-48 rounded-full border border-accent-primary/20 flex items-center justify-center group hover:bg-accent-primary transition-all duration-500"
+                            >
                                 <span className="text-[10px] mono-signal text-white font-bold uppercase tracking-widest group-hover:text-black">INITIATE_ENQUIRY</span>
-                            </button>
+                            </a>
                         </div>
                     </div>
                 </section>

@@ -165,9 +165,12 @@ export default function Home() {
             <p className="text-secondary-text text-lg">
               Our independent platforms are built on a proprietary architecture. We occasionally extend this core to partner with organizations on bespoke high-complexity systems.
             </p>
-            <button className="text-accent-primary font-mono text-sm uppercase tracking-widest hover:underline decoration-2 underline-offset-8">
+            <a
+              href="mailto:rob.marriott.development@googlemail.com"
+              className="text-accent-primary font-mono text-sm uppercase tracking-widest hover:underline decoration-2 underline-offset-8"
+            >
               Enquire about System Architecture Partnerships [&gt;]
-            </button>
+            </a>
           </div>
         </div>
 
