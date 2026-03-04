@@ -13,10 +13,10 @@ export default function LatticePage() {
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
                         <div className="space-y-8">
                             <div className="mono-signal">CATEGORY: PERFORMANCE_PLANNING</div>
-                            <h1 className="text-6xl md:text-8xl font-extrabold text-white uppercase tracking-tighter leading-none">
+                            <h1 className="text-5xl sm:text-6xl md:text-8xl font-extrabold text-white uppercase tracking-tighter leading-[0.9] sm:leading-none">
                                 PROJECT ARCHITECTURE<span className="block text-accent-primary">THAT SCALES</span>
                             </h1>
-                            <p className="text-xl text-secondary-text max-w-lg italic border-l-2 border-accent-primary pl-6">
+                            <p className="text-lg sm:text-xl text-secondary-text max-w-lg italic border-l-2 border-accent-primary pl-6">
                                 Lattice is a structured planning engine designed for high-stakes environments where precision is non-negotiable.
                             </p>
                         </div>

@@ -20,23 +20,25 @@ export default function Home() {
               <span className="w-1 h-1 rounded-full bg-accent-primary animate-pulse" />
             </div>
 
-            <h1 className="text-6xl md:text-8xl font-extrabold tracking-tighter text-white uppercase">
+            <h1 className="text-5xl sm:text-6xl md:text-8xl font-extrabold tracking-tighter text-white uppercase leading-none">
               ROB<span className="text-accent-primary">/</span>CORE
             </h1>
 
-            <p className="text-xl md:text-2xl text-secondary-text font-medium max-w-2xl mx-auto leading-tight">
+            <p className="text-lg sm:text-xl md:text-2xl text-secondary-text font-medium max-w-2xl mx-auto leading-tight px-4 md:px-0">
               Engineering Structured Intelligence for Complex Environments.
             </p>
-            <div className="pt-4 flex justify-center items-center space-x-4 opacity-40">
-              <span className="mono-signal text-[8px] md:text-[10px] tracking-[0.2em] whitespace-nowrap">Core systems // Core architecture // Core logic // Core intelligence</span>
+            <div className="pt-4 flex justify-center items-center space-x-4 opacity-40 px-6">
+              <span className="mono-signal text-[7px] sm:text-[8px] md:text-[10px] tracking-[0.2em] whitespace-normal md:whitespace-nowrap text-center">Core systems // Core architecture // Core logic // Core intelligence</span>
             </div>
           </header>
 
-          <section className="pt-12">
-            <button className="group flex items-center space-x-4 mx-auto border border-white/10 px-8 py-4 bg-surface hover:border-accent-primary transition-all duration-300">
-              <span className="text-sm font-bold uppercase tracking-widest text-white">Explore Our Architecture</span>
-              <ArrowRight className="w-4 h-4 text-accent-primary group-hover:translate-x-1 transition-transform" />
-            </button>
+          <section className="pt-8 md:pt-12">
+            <Link href="/architecture">
+              <button className="group flex items-center space-x-4 mx-auto border border-white/10 px-6 py-3 md:px-8 md:py-4 bg-surface hover:border-accent-primary transition-all duration-300">
+                <span className="text-xs md:text-sm font-bold uppercase tracking-widest text-white">Explore Our Architecture</span>
+                <ArrowRight className="w-4 h-4 text-accent-primary group-hover:translate-x-1 transition-transform" />
+              </button>
+            </Link>
           </section>
         </div>
 

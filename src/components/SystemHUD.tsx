@@ -83,8 +83,8 @@ export default function SystemHUD() {
                 </div>
             </div>
 
-            {/* Bottom Corners: Coordinates */}
-            <div className="absolute bottom-6 left-6">
+            {/* Bottom Corners: Coordinates - Hidden on mobile for less clutter */}
+            <div className="absolute bottom-6 left-6 hidden sm:block">
                 <div className="flex items-center space-x-2 opacity-40">
                     <span className="mono-signal text-[10px]">X_{mouseCoords.x.toString().padStart(4, '0')}</span>
                     <span className="h-2 w-px bg-white/20" />
@@ -93,7 +93,7 @@ export default function SystemHUD() {
             </div>
 
             <div className="absolute bottom-6 right-6">
-                <span className="mono-signal text-[8px] opacity-20">ENGR_CORE_V1.R.S_ARCH</span>
+                <span className="mono-signal text-[7px] sm:text-[8px] opacity-20 uppercase">ENGR_CORE_V1.R.S_ARCH // UK</span>
             </div>
 
             {/* Frame Brackets - Hidden on mobile */}

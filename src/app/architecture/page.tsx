@@ -29,7 +29,7 @@ export default function ArchitecturePage() {
                                 initial={{ y: 20, opacity: 0 }}
                                 animate={{ y: 0, opacity: 1 }}
                                 transition={{ duration: 0.8, delay: 0.2 }}
-                                className="text-5xl md:text-7xl font-extrabold text-white uppercase tracking-tighter leading-none"
+                                className="text-4xl sm:text-5xl md:text-7xl font-extrabold text-white uppercase tracking-tighter leading-none"
                             >
                                 WHO <span className="text-accent-primary drop-shadow-[0_0_15px_rgba(16,185,129,0.3)]">WE ARE</span>
                             </motion.h1>
@@ -37,7 +37,7 @@ export default function ArchitecturePage() {
                                 initial={{ opacity: 0 }}
                                 animate={{ opacity: 1 }}
                                 transition={{ duration: 1, delay: 0.4 }}
-                                className="space-y-6 text-xl text-secondary-text border-l border-accent-primary/20 pl-6 leading-relaxed"
+                                className="space-y-6 text-lg sm:text-xl text-secondary-text border-l border-accent-primary/20 pl-4 md:pl-6 leading-relaxed"
                             >
                                 <p>
                                     RobCore is a UK-based digital product studio focused on designing and engineering structured software systems for complex professional environments.
@@ -51,7 +51,7 @@ export default function ArchitecturePage() {
                             initial={{ x: 20, opacity: 0 }}
                             animate={{ x: 0, opacity: 1 }}
                             transition={{ duration: 0.8, delay: 0.6 }}
-                            className="bg-surface/30 p-12 border border-white/5 mt-12 md:mt-0 backdrop-blur-sm relative"
+                            className="bg-surface/30 p-8 sm:p-12 border border-white/5 mt-8 md:mt-0 backdrop-blur-sm relative"
                         >
                             <div className="absolute top-0 right-0 w-8 h-8 border-r border-t border-accent-primary/20" />
                             <p className="text-secondary-text italic leading-relaxed relative z-10">
