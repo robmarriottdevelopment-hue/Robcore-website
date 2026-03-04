@@ -32,9 +32,9 @@ export default function RootLayout({
         className={`${inter.variable} ${mono.variable} antialiased`}
       >
         <VideoBackground />
-        <div className="fixed-grid-overlay" />
         <SystemHUD />
         <Navbar />
+
         <AnimatePresence mode="wait">
           {children}
         </AnimatePresence>
