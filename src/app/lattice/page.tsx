@@ -86,8 +86,9 @@ export default function LatticePage() {
                         <Link href="/" className="text-white font-extrabold tracking-tighter text-3xl uppercase">
                             ROB<span className="text-accent-primary">/</span>CORE
                         </Link>
-                        <div className="mono-signal text-[10px] space-x-8">
+                        <div className="mono-signal text-[10px] flex flex-col md:flex-row justify-center items-center gap-4 md:gap-12 opacity-50 uppercase">
                             <span>© 2026 ROBCORE SYSTEMS</span>
+                            <Link href="/privacy-policy" className="hover:text-accent-primary transition-colors">Privacy Policy</Link>
                             <span>ENGINEERED_IN_UK</span>
                         </div>
                     </div>

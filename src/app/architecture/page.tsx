@@ -5,6 +5,7 @@ import PageTransition from "@/components/PageTransition";
 import SystemGraph from "@/components/SystemGraph";
 import { Shield, Cpu, Layers, Maximize, Zap, Anchor } from "lucide-react";
 import { motion } from "framer-motion";
+import Link from "next/link";
 
 export default function ArchitecturePage() {
     return (
@@ -151,9 +152,10 @@ export default function ArchitecturePage() {
                 </section>
 
                 <footer className="relative z-10 w-full border-t border-white/5 pt-24 text-center">
-                    <div className="mono-signal text-[10px] space-x-12 opacity-30">
+                    <div className="mono-signal text-[10px] flex justify-center items-center gap-12 opacity-30 uppercase">
                         <span>UK_STUDIO_ARCH</span>
                         <span>© 2026 ROBCORE</span>
+                        <Link href="/privacy-policy" className="hover:text-accent-primary transition-colors">Privacy Policy</Link>
                         <span>V1.P.MODEL</span>
                     </div>
                 </footer>

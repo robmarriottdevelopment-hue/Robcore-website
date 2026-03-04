@@ -5,6 +5,7 @@ import PageTransition from "@/components/PageTransition";
 import SystemGraph from "@/components/SystemGraph";
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 import { motion } from "framer-motion";
 
 export default function Home() {
@@ -181,7 +182,10 @@ export default function Home() {
               <span className="h-4 w-px bg-white/10" />
               <span className="text-[10px] text-secondary-text mono-signal">London // UK</span>
             </div>
-            <p className="text-[10px] text-secondary-text mono-signal uppercase">© 2026 RobCore Systems. All rights architected.</p>
+            <div className="flex flex-col md:flex-row items-center gap-4 md:gap-8">
+              <Link href="/privacy-policy" className="text-[10px] text-secondary-text mono-signal uppercase hover:text-accent-primary transition-colors">Privacy Policy</Link>
+              <p className="text-[10px] text-secondary-text mono-signal uppercase">© 2026 RobCore Systems. All rights architected.</p>
+            </div>
           </div>
         </footer>
       </main>
