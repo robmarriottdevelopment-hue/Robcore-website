@@ -7,8 +7,16 @@ import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
+import { useState } from "react";
+import InteractiveVideoCard from "@/components/InteractiveVideoCard";
+import VideoModal from "@/components/VideoModal";
 
 export default function Home() {
+  const [modalVideo, setModalVideo] = useState<{ src: string; title: string } | null>(null);
+
+  const openVideo = (src: string, title: string) => {
+    setModalVideo({ src, title });
+  };
   return (
     <PageTransition>
       <main className="relative min-h-screen flex flex-col items-center px-6 overflow-hidden bg-transparent pt-32">
@@ -47,7 +55,7 @@ export default function Home() {
           <div className="flex flex-col md:flex-row justify-between items-end gap-6 border-b border-white/10 pb-8">
             <div className="space-y-2">
               <span className="mono-signal">FLAGSHIP_PLATFORM</span>
-              <h2 className="text-4xl md:text-5xl font-extrabold text-white uppercase tracking-tighter">LATTICE<span className="text-accent-primary">/</span>PM</h2>
+              <h2 className="text-4xl md:text-5xl font-extrabold text-white uppercase tracking-tighter">PROJECTPILOT</h2>
             </div>
             <p className="text-secondary-text max-w-md text-sm md:text-base italic">
               "Project architecture that scales with context. Not a task manager—a structured planning engine."
@@ -115,50 +123,31 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-            <div className="group space-y-4">
-              <div className="aspect-video bg-surface border border-white/5 overflow-hidden relative">
-                <motion.div
-                  whileHover={{ scale: 1.05 }}
-                  transition={{ duration: 0.6, ease: "easeOut" }}
-                  className="absolute inset-0"
-                >
-                  <Image
-                    src="/diagnostic-viz.jpg"
-                    alt="Diagnostic Intelligence System"
-                    fill
-                    className="object-cover opacity-60 group-hover:opacity-80 transition-opacity"
-                  />
-                </motion.div>
-                <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-60" />
-                <div className="absolute inset-0 bg-gradient-to-br from-accent-primary/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
-                <div className="absolute bottom-4 left-4 mono-signal text-[10px] z-10">CORE_ENG // 001</div>
-              </div>
-              <h3 className="text-white font-bold uppercase tracking-widest text-lg group-hover:text-accent-primary transition-colors">Diagnostic Intelligence System</h3>
-              <p className="text-secondary-text text-sm max-w-md">A structured analytical environment for management consultants to identify root causes, surface systemic patterns, and translate organisational data into strategic insight. Designed to support diagnosis, maturity assessment, thematic analysis, and evidence-led transformation.</p>
-            </div>
-            <div className="group space-y-4">
-              <div className="aspect-video bg-surface border border-white/5 overflow-hidden relative">
-                <motion.div
-                  whileHover={{ scale: 1.05 }}
-                  transition={{ duration: 0.6, ease: "easeOut" }}
-                  className="absolute inset-0"
-                >
-                  <Image
-                    src="/competency-dash.png"
-                    alt="Competency Intelligence Engine"
-                    fill
-                    className="object-cover opacity-60 group-hover:opacity-80 transition-opacity"
-                  />
-                </motion.div>
-                <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-60" />
-                <div className="absolute inset-0 bg-gradient-to-br from-accent-primary/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
-                <div className="absolute bottom-4 left-4 mono-signal text-[10px] z-10">CORE_ENG // 002</div>
-              </div>
-              <h3 className="text-white font-bold uppercase tracking-widest text-lg group-hover:text-accent-primary transition-colors">Competency Intelligence Engine</h3>
-              <p className="text-secondary-text text-sm max-w-md">An integrated learning and capability architecture designed to align competency frameworks, resource intelligence, and structured development pathways. Built to give organisations visibility over capability maturity, skill progression, and deployment readiness — all within a unified digital environment.</p>
-            </div>
+            <InteractiveVideoCard
+              title="Diagnostic Intelligence System"
+              description="A structured analytical environment for management consultants to identify root causes, surface systemic patterns, and translate organisational data into strategic insight. Designed to support diagnosis, maturity assessment, thematic analysis, and evidence-led transformation."
+              videoSrc="/assets/projectpilot.mp4" 
+              thumbnailSrc="/diagnostic-viz.jpg"
+              metadata="CORE_ENG // 001"
+              onClick={() => openVideo("/assets/projectpilot.mp4", "Diagnostic Intelligence System")}
+            />
+            <InteractiveVideoCard
+              title="Competency Intelligence Engine (PROGREDA)"
+              description="An integrated learning and capability architecture designed to align competency frameworks, resource intelligence, and structured development pathways. Built to give organisations visibility over capability maturity, skill progression, and deployment readiness — all within a unified digital environment."
+              videoSrc="/assets/progreda-promo.mp4"
+              thumbnailSrc="/competency-dash.png"
+              metadata="CORE_ENG // 002"
+              onClick={() => openVideo("/assets/progreda-promo.mp4", "Competency Intelligence Engine (PROGREDA)")}
+            />
           </div>
         </div>
+
+        <VideoModal
+          isOpen={!!modalVideo}
+          onClose={() => setModalVideo(null)}
+          videoSrc={modalVideo?.src || ""}
+          title={modalVideo?.title || ""}
+        />
 
         {/* Studio Capability Section */}
         <div className="relative z-10 w-full max-w-7xl px-6 mt-48 mb-48 text-center border-t border-white/5 pt-24">
